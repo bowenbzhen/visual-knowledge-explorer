@@ -1,0 +1,9 @@
+{
+  "name": "visual-knowledge-explorer",
+  "version": "2.0.0",
+  "description": "Generate a visual taxonomy HTML page from any concept",
+  "type": "module",
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.4.5"
+  }
+}
